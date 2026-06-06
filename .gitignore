@@ -1,12 +1,11 @@
 node_modules/
 dist/
 .next/
-.env
-.env.local
-backend/.env
-frontend/.env.local
+# Environment files (never commit secrets)
+**/.env
+**/.env.local
+**/.env.*
+!**/.env.example
 *.log
 .DS_Store
 backend/uploads/
-backend/dist/
-frontend/.next/
